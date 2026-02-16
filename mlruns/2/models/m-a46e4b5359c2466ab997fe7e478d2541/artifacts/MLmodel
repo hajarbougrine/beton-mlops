@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/dell/Documents/Projectml/beton_mlops/mlruns/2/models/m-a46e4b5359c2466ab997fe7e478d2541/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-a46e4b5359c2466ab997fe7e478d2541
+model_size_bytes: 466848
+model_uuid: m-a46e4b5359c2466ab997fe7e478d2541
+prompts: null
+run_id: 1bf8f8a80b2949c186695bc6a1a9230e
+utc_time_created: '2026-02-15 18:29:33.273107'
